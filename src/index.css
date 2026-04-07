@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #494b49;
+}
+.box {
+    font-family: "Rubik";
+    font-weight: 600;
+    font-size: 32px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3px;
+    text-transform: uppercase;
+    border-radius:2px;
+}
+
+.title {
+    font-family: Montserrat;
+    font-size: 50px;
+    background-color: #79b851;
+    color: white;
+    padding: 10px 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+@keyframes pop {
+  0% {
+    transform: scale(0.8);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Class to trigger animation */
+.pop {
+  animation: pop 0.15s ease-in-out;
+}
+
+.box-unused {
+    color: #393E4C;
+    border: 2px solid #c0c5d3;
+}
+
+.letter-absent {
+    background-color: #a4aec4;
+    color: white;
+    border: 2px solid #a4aec4,
+
+}
+
+.letter-elsewhere {
+    background-color: #f3c237;
+    color: white;
+    border: 2px solid #f3c237;
+
+}
+
+.letter-found {
+    background-color: #79b851;
+    color: white;
+    border: 2px solid #79b851,
+
+}
+
+.letter-written {
+    background-color: white;
+    border: 2px solid #393E4C;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    margin-top: 10vh;
+    background-color: #494b49;
+    height: 100%;
+}
+
+
+.letter {
+    font-family: "Rubik";
+    font-weight: 600;
+    font-size: 20px;
+    display: flex;
+    height: 54px;
+    justify-content: center;
+    align-items: center;
+    margin: 3px;
+    text-transform: uppercase;
+    border-radius:5px;
+}
+
+.letter-unused {
+    background-color: #dce1ed;
+    border: 2px solid #dce1ed;
+    color: #414a5e;
+}
+
+.One {
+    width: 54px;
+}
+
+.Two {
+    width: 60.67px;
+}
+
+.Three {
+    width: 51.45px;
+}
+
+.letter:hover {
+    background-color: #c4cbdd;
+    /* color:white; */
+}
+
+.keyboard-row {
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.keyboard {
+    margin-top: 50px;
+}
+
+.erase {
+    width: 92.92px;
+}
+
+.enter {
+   width: 92.91px; 
+}
+
+.title-screen {
+    font-family: "Rubik";
+    font-weight: 600;
+    height: 100vh;            /* Full screen height */
+    width: 100vw;             /* Full screen width */
+    display: flex;
+    justify-content: center; 
+    flex-direction: column;
+    align-items: center;     
+    /* background-color: #e3e6e3;  */
+    color: white;
+}
+
+.title-screen h1 {
+    font-size: 108px;
+    letter-spacing: 8px;
+    font-weight: bold;
+    margin-bottom: 80px;
+}
+
+.playButton {
+    padding: 50px 80px;
+    border-radius: 20px;
+    background-color: #6fb642;
+    font-size: 72px;
+    cursor: pointer;
+    color: white;
+}
+.playButton:hover {
+    border-radius: 20px;
+    background-color: #5a9636;
+}
